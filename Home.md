@@ -1,7 +1,16 @@
 # The Bronze Coast
+On the coastline to the far east on the continent of Antila lies a string of seven City States collectively referred to as The Bronze Coast.
+While they are each formidable city states in their own right, with their own standing armies and internal, political structures, they're all ruled together by The First Council.
 
-> For more than one hundred years, the Grand Visir has ruled over this region and brought it into it's prosperous, golden age.
+At the head of the Council is the Grand Visir, an elected position within the council. Currently this post is being held by Shabur The Magnificent. He has ruled The First Council for the last 109 years. This is the longest time that any one Grand Visir has been in the position, and preparations are ongoing to celebrate his 110th aniversary next year.
 
-- _Vilaslaw Nomi, Historian_
+## Orata
+This is the location of The Grand Visir's palace, and the defacto capitol of The Bronze Coast. Situated in the Southern part of the Bronze Coast by the mouth of the Lotus River Orata is build around The Grand Market in the eastern part of the city, and The Visir's grand temple in the center.
 
-The Bronze Coast is a collection of city states on the far eastern borders of the continent of Anheim under the rule of The Grand Visir and the First Council.
+## Races
+There are many, different races that occupy The Bronze Coast. But most notible are: Genies of various kinds, Giths of various descent, Tieflings, Genasi, Kalashtar, and various, minor races and other communities.
+The Grand Visir is a Efreeti, and this has lead to the various dereviations of the Genies have enjoyed more prosperity than other races. But there are many prominent Tieflings and Genasi in the varied cities of The Bronze Coast.
+There are hardly any of the more common races that roams the huge plains and forests to the far West such as Elves, Human, Dwarves and other of the human halfbreeds.
+
+## Resources
+* https://watabou.itch.io/medieval-fantasy-city-generator
