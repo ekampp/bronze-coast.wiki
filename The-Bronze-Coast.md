@@ -1,4 +1,3 @@
-# The Bronze Coast
 On the coastline to the far east on the continent of Antila lies a string of seven City States collectively referred to as The Bronze Coast.
 While they are each formidable city-states in their own right, with their own standing armies and internal, political structures, they're all ruled together by The First Council.
 
